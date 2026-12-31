@@ -14,7 +14,7 @@ packages:
   - name: joshdk/retry@v1.4.0
   - name: kubernetes-sigs/kind@v0.32.0
   - name: kubernetes-sigs/kustomize@kustomize/v5.8.3
-  - name: kubernetes/kubectl@v1.36.3
+  - name: kubernetes/kubectl@v1.38.0
   - name: mikefarah/yq@v4.55.1
   - name: prometheus/alertmanager@v0.35.1
   - name: prometheus/prometheus@v3.13.2
