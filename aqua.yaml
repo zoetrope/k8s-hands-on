@@ -12,7 +12,7 @@ packages:
   - name: grafana/loki/logcli@v3.7.11
   - name: helm/helm@v4.3.3
   - name: joshdk/retry@v1.4.0
-  - name: kubernetes-sigs/kind@v0.32.0
+  - name: kubernetes-sigs/kind@v0.33.0
   - name: kubernetes-sigs/kustomize@kustomize/v5.8.3
   - name: kubernetes/kubectl@v1.38.0
   - name: mikefarah/yq@v4.55.1
