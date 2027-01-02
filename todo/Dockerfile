@@ -23,7 +23,7 @@ RUN cd ui && npm ci
 COPY ui/ ui/
 RUN cd ui && npm run build
 
-FROM ghcr.io/cybozu/ubuntu:24.04 AS runtime
+FROM ghcr.io/cybozu/ubuntu:26.04 AS runtime
 
 LABEL org.opencontainers.image.source=https://github.com/zoetrope/k8s-hands-on
 
